@@ -1,0 +1,10 @@
+pandas
+numpy
+scikit-learn
+streamlit
+folium
+streamlit-folium
+thefuzz
+python-levenshtein
+joblib
+matplotlib
